@@ -1,0 +1,307 @@
+/* Calm Focus Color Palette */
+:root {
+    --background-light: #FAF9F6;
+    --background-card: #FFFFFF;
+    --background-alt: #F5F0FF;
+    --primary: #6C63FF;
+    --primary-light: #918BFF;
+    --secondary: #FF6584;
+    --secondary-light: #FF8DA1;
+    --accent: #FFD369;
+    --success: #00B894;
+    --warning: #FDCB6E;
+    --error: #D63031;
+    --text-primary: #2D3436;
+    --text-secondary: #636E72;
+    --text-muted: #B2BEC3;
+}
+
+/* Page Background */
+.stApp {
+    background-color: #F5F5DC !important; /* Beige background */
+}
+
+/* Center the site title */
+.main-title { 
+    text-align: center; 
+    font-size: 2.2rem; 
+    font-weight: 800; 
+    margin: 0.4rem 0 1.2rem; 
+    color: #000000 !important; /* Pure black for maximum contrast */
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+}
+
+.subtitle { 
+    font-size: 0.95rem; 
+    text-align: center; 
+    margin-top: -6px; 
+    color: #000000 !important; /* Pure black for maximum contrast */
+    font-weight: 600;
+}
+
+.page-intro { 
+    font-weight: 700; 
+    font-size: 1.1rem; 
+    margin-top: 0.5rem; 
+    color: #000000 !important; /* Pure black for maximum contrast */
+}
+
+.small-muted { 
+    color: #1a1a1a !important; /* Very dark for better readability */
+    font-size: 0.9rem; 
+    font-weight: 600;
+}
+
+.card { 
+    border-radius: 18px; 
+    padding: 18px; 
+    box-shadow: 0 6px 24px rgba(108, 99, 255, 0.1); 
+    background: var(--background-card);
+    border: 1px solid rgba(108, 99, 255, 0.1);
+    margin: 0.5rem 0;
+}
+
+/* Remove any white backgrounds from Streamlit containers */
+.stApp > div {
+    background-color: transparent !important;
+}
+
+.block-container {
+    background-color: transparent !important;
+}
+
+/* Ensure no white rectangles appear */
+div[data-testid="stAppViewContainer"] {
+    background-color: #F5F5DC !important;
+}
+
+.navbar { 
+    margin-bottom: 0.75rem; 
+    background-color: var(--background-alt);
+}
+
+/* Button Styling */
+.stButton > button {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: var(--background-card);
+    border: none;
+    border-radius: 12px;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(108, 99, 255, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(108, 99, 255, 0.4);
+    background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+}
+
+/* Input Styling */
+.stTextArea > div > div > textarea,
+.stTextInput > div > div > input {
+    border-radius: 12px;
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    transition: all 0.3s ease;
+    font-size: 1.2rem !important;
+    padding: 1rem !important;
+    background-color: var(--background-card);
+    color: #000000 !important; /* Pure black for maximum contrast */
+    font-weight: 600;
+    caret-color: var(--primary) !important; /* Always show purple cursor */
+}
+
+/* Placeholder text styling - make it darker and more readable */
+.stTextArea > div > div > textarea::placeholder,
+.stTextInput > div > div > input::placeholder {
+    color: #4A4A4A !important; /* Dark gray for better readability */
+    font-weight: 500 !important;
+    opacity: 1 !important; /* Ensure full opacity */
+}
+
+/* Cursor/typing indicator styling */
+.stTextArea > div > div > textarea:focus,
+.stTextInput > div > div > input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+    caret-color: var(--primary) !important; /* Purple cursor color */
+}
+
+/* Selectbox Styling */
+.stSelectbox > div > div {
+    background-color: var(--background-card);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: 12px;
+}
+
+/* Slider Styling */
+.stSlider > div > div > div > div {
+    background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+/* Progress Bar Styling */
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+/* Success Messages */
+.stSuccess {
+    background-color: rgba(0, 184, 148, 0.1);
+    border: 1px solid var(--success);
+    color: var(--success);
+}
+
+/* Warning Messages */
+.stWarning {
+    background-color: rgba(253, 203, 110, 0.1);
+    border: 1px solid var(--warning);
+    color: var(--warning);
+}
+
+/* Error Messages */
+.stError {
+    background-color: rgba(214, 48, 49, 0.1);
+    border: 1px solid var(--error);
+    color: #8B0000 !important; /* Dark red for better readability against light background */
+    font-weight: 700 !important;
+}
+
+/* Sidebar Styling */
+.css-1d391kg {
+    background-color: var(--background-alt);
+}
+
+/* Metric Styling */
+.stMetric {
+    background-color: var(--background-card);
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid rgba(108, 99, 255, 0.1);
+}
+
+/* Divider Styling */
+.stDivider {
+    border-color: rgba(108, 99, 255, 0.2);
+}
+
+/* General Text Contrast Improvements */
+.stMarkdown, .stMarkdown p, .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4, .stMarkdown h5, .stMarkdown h6 {
+    color: #000000 !important;
+}
+
+.stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
+    color: #000000 !important;
+    font-weight: 700;
+}
+
+.stMarkdown p {
+    color: #000000 !important;
+    font-weight: 600;
+}
+
+/* Caption and small text */
+.stCaption {
+    color: #1a1a1a !important;
+    font-weight: 600;
+}
+
+/* Metric labels and values */
+.stMetric > div > div {
+    color: #000000 !important;
+    font-weight: 700;
+}
+
+/* Sidebar text */
+.css-1d391kg .stMarkdown, .css-1d391kg .stMarkdown p {
+    color: #000000 !important;
+    font-weight: 600;
+}
+
+/* Button text */
+.stButton > button {
+    color: #FFFFFF !important;
+    font-weight: 600;
+}
+
+/* Selectbox text */
+.stSelectbox > div > div > div {
+    color: #000000 !important;
+    font-weight: 600;
+}
+
+/* Label text */
+.stTextInput > label, .stTextArea > label, .stSelectbox > label, .stSlider > label, .stNumberInput > label {
+    color: #000000 !important;
+    font-weight: 600;
+}
+
+/* Tab styling for sign in/sign up */
+.stTabs [data-baseweb="tab-list"] button {
+    color: #000000 !important;
+    font-weight: 600 !important;
+}
+
+.stTabs [data-baseweb="tab-list"] button[aria-selected="true"] {
+    color: #000000 !important;
+    font-weight: 700 !important;
+}
+
+/* Success messages - make darker too */
+.stSuccess {
+    background-color: rgba(0, 184, 148, 0.1);
+    border: 1px solid var(--success);
+    color: #006400 !important; /* Dark green for better readability */
+    font-weight: 600 !important;
+}
+
+/* Info messages - make darker */
+.stInfo {
+    color: #000080 !important; /* Dark blue for better readability */
+    font-weight: 600 !important;
+}
+
+/* Dinosaur Card Styling */
+.dinosaur-card {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dinosaur-name {
+    color: #4A90E2;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+}
+
+.dinosaur-image-container {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dinosaur-image-container img {
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    height: auto;
+}
+
+.dinosaur-choice {
+    color: #666666;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}

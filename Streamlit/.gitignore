@@ -1,0 +1,12 @@
+# Secrets and virtual env (custom layout)
+.venv/.env
+.venv/
+.env/
+.env
+
+# Local virtual environments
+venv/
+
+# OS / editor noise
+.DS_Store
+__pycache__/
